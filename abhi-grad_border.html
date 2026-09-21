@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gradient</title>
+    <style>
+        body{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            background-color: #17202a;
+        }
+        .grad {
+            width: 320px;
+            height: 300px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 22px;
+            font-weight: bold;
+            font-family: Arial, sans-serif;
+            border-radius: 14px;
+        }
+        .box{
+            width: 284px;
+            height: 376px;
+            border: 6px solid;
+            border-image: linear-gradient(205deg, #f6bd60, #5bc0be, #3a506b, #ee6c4d) 1;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+<body>
+    <div class="grad">
+        <div class="box">
+            <p>This is a gradient border</p>
+        </div>
+    </div>
+</body>
+</html>

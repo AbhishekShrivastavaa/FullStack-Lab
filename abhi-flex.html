@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flex Control</title>
+    <style>
+        .container{
+            display: flex;
+            height: 14vh;
+            width: 100%;
+            border: 2px solid #293241;
+        }
+        .box{
+            border: 1px solid #293241;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            width: 92px;
+        }
+        .box1{
+            background-color: #70c1b3;
+            flex-basis: 92px;
+        }
+        .box2{
+            background-color: #b8d890;
+            flex-grow: 1;
+        }
+        .box3{
+            background-color: #f29e8e;
+        }
+        .box4{
+            background-color: #f2d479;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="box box1">Box 1</div>
+        <div class="box box2">Box 2</div>
+        <div class="box box3">Box 3</div>
+        <div class="box box4">Box 4</div>
+
+    </div>
+</body>
+</html>

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Selectors in CSS</title>
+    <style>
+        .container {
+            color: #263238;
+            font-family: Georgia, serif;
+            font-size: 34px;
+        }
+        h1{
+            color: #c44b3c;
+            font-size: 30px;
+        }
+        .highlight {
+            color: #b6d957;
+            font-weight: bold;
+        }
+        #unique {
+            color: #3857b7;
+            font-style: italic;
+        }
+        p{
+            font-size: 19px;
+        }
+        input[type="Username"] {
+            border: 2px solid #3857b7;
+            padding: 9px;
+            font-size: 15px;
+        }
+        </style>
+</head>
+<body>
+    <div class="container">Hii
+        <h1>Selectors</h1>
+        <p>This is a paragraph.</p>
+        <p class="highlight">This is a highlighted paragraph.</p>
+        <p id="unique">This is a unique paragraph.</p>
+        <input type="text">
+    </div>
+</body>
+</html>
